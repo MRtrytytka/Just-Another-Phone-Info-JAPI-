@@ -1,0 +1,13 @@
+JAPI helps you explore information about your Android device.
+
+Features include:
+- Device overview
+- Battery information
+- Hardware and display details
+- Network information
+- Android system information
+- Sensor information
+- Installed applications
+- Search across device information
+
+JAPI includes Polish and English interface translations.

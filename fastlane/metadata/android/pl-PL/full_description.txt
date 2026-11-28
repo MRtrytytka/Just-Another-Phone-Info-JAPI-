@@ -1,0 +1,13 @@
+JAPI pomaga poznawać informacje o urządzeniu z systemem Android.
+
+Funkcje obejmują:
+- Podsumowanie urządzenia
+- Informacje o baterii
+- Szczegóły sprzętu i ekranu
+- Informacje o sieci
+- Informacje o systemie Android
+- Informacje o czujnikach
+- Zainstalowane aplikacje
+- Wyszukiwanie informacji o urządzeniu
+
+JAPI zawiera polskie i angielskie tłumaczenie interfejsu.
