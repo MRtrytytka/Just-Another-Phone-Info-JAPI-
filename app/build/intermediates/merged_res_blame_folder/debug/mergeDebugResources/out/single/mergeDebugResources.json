@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.japi.app-debug-59:/drawable_ic_launcher.xml.flat",
+        "source": "com.japi.app-main-61:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.japi.app-debug-59:/xml_locales_config.xml.flat",
+        "source": "com.japi.app-main-61:/xml/locales_config.xml"
+    }
+]

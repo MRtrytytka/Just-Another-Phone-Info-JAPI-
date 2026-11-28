@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="urn:oasis:names:tc:xliff:document:1.2">
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"Przejdź na stronę główną"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"Przejdź wyżej"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"Więcej opcji"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"Gotowe"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"Pokaż wszystko"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"Wybierz aplikację"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"WYŁ."</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"WŁ."</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt+"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl+"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"Delete"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"Enter"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Funkcyjny+"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta+"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Shift+"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"spacja"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym+"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"Menu+"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"Szukaj…"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"Wyczyść zapytanie"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"Zapytanie"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"Szukaj"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"Wyślij zapytanie"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"Wyszukiwanie głosowe"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Udostępnij przez:"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Udostępnij przez: <ns1:g id="APPLICATION_NAME">%s</ns1:g>"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Zwiń"</string>
+    <string name="android_version">Wersja Androida</string>
+    <string name="app_full_name">Just Another Phone Info</string>
+    <string name="app_installed">Zainstalowano</string>
+    <string name="app_min_sdk">Minimalne SDK</string>
+    <string name="app_name">JAPI</string>
+    <string name="app_package">Pakiet</string>
+    <string name="app_target_sdk">Docelowe SDK</string>
+    <string name="app_type">Typ</string>
+    <string name="app_type_system">Systemowa</string>
+    <string name="app_type_user">Użytkownika</string>
+    <string name="app_updated">Ostatnia aktualizacja</string>
+    <string name="app_version">Wersja</string>
+    <string name="app_version_code">Kod wersji</string>
+    <string formatted="true" name="apps_count">Aplikacji: %1$d</string>
+    <string name="apps_filter_all">Wszystkie</string>
+    <string name="apps_filter_system">Systemowe</string>
+    <string name="apps_filter_user">Użytkownika</string>
+    <string name="apps_note">Pokazuje aplikacje z ikoną w launcherze (zasady widoczności pakietów Androida).</string>
+    <string name="back">Wstecz</string>
+    <string name="battery_charge_counter">Pozostały ładunek</string>
+    <string name="battery_current">Prąd (chwilowy)</string>
+    <string name="battery_cycles">Cykle ładowania</string>
+    <string name="battery_health">Kondycja</string>
+    <string name="battery_level">Poziom</string>
+    <string name="battery_power_source">Źródło zasilania</string>
+    <string name="battery_present">Bateria obecna</string>
+    <string name="battery_status">Stan ładowania</string>
+    <string name="battery_tech">Technologia</string>
+    <string name="battery_temp">Temperatura</string>
+    <string name="battery_voltage">Napięcie</string>
+    <string name="brightness_auto">Automatyczny</string>
+    <string name="brightness_manual">Ręczny</string>
+    <string name="build_board">Płyta</string>
+    <string name="build_bootloader">Bootloader</string>
+    <string name="build_brand">Marka</string>
+    <string name="build_display">Numer kompilacji</string>
+    <string name="build_fingerprint">Odcisk kompilacji</string>
+    <string name="build_hardware">Sprzęt</string>
+    <string name="build_id">Identyfikator kompilacji</string>
+    <string name="build_product">Produkt</string>
+    <string name="build_radio">Oprogramowanie radia</string>
+    <string name="build_soc">SoC</string>
+    <string name="build_tags">Tagi</string>
+    <string name="build_time">Czas kompilacji</string>
+    <string name="build_type">Typ kompilacji</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Odbierz"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Wideo"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"Odrzuć"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Rozłącz"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Połączenie przychodzące"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"Trwa połączenie"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Filtruję połączenie przychodzące"</string>
+    <string name="clear">Wyczyść</string>
+    <string name="close">Zamknij</string>
+    <string msgid="406453423630273620" name="close_drawer">"Zamknij menu nawigacyjne"</string>
+    <string msgid="7573152094250666567" name="close_sheet">"Zamknij arkusz"</string>
+    <string name="codename">Nazwa kodowa urządzenia</string>
+    <string name="copied">Skopiowano informacje o urządzeniu do schowka</string>
+    <string name="copy_all">Kopiuj informacje o urządzeniu</string>
+    <string name="cpu_abis">Obsługiwane ABI</string>
+    <string name="cpu_architecture">Architektura procesora</string>
+    <string name="cpu_cores">Rdzenie procesora</string>
+    <string name="cpu_hardware">Platforma</string>
+    <string formatted="true" name="cpu_max_clock">Maks. taktowanie (rdzeń %1$s)</string>
+    <string name="cpu_model">Model procesora</string>
+    <string msgid="8038256446254964252" name="default_error_message">"Nieprawidłowe dane wejściowe"</string>
+    <string msgid="6312721426453364202" name="default_popup_window_title">"Wyskakujące okienko"</string>
+    <string name="device_name">Nazwa urządzenia</string>
+    <string name="display_brightness">Jasność (ustawienie systemu)</string>
+    <string name="display_brightness_mode">Tryb jasności</string>
+    <string name="display_density">Gęstość</string>
+    <string name="display_density_scale">Skala gęstości</string>
+    <string name="display_diagonal">Przekątna (w przybliżeniu)</string>
+    <string name="display_font_scale">Skala czcionki</string>
+    <string name="display_physical_dpi">Fizyczne DPI (X × Y)</string>
+    <string name="display_physical_size">Wymiary fizyczne (w przybliżeniu)</string>
+    <string name="display_refresh">Aktualne odświeżanie</string>
+    <string name="display_refresh_rates">Obsługiwane odświeżanie</string>
+    <string name="display_resolution">Rozdzielczość</string>
+    <string name="display_smallest_width">Najmniejsza szerokość</string>
+    <string name="display_wide_gamut">Szeroka gama kolorów</string>
+    <string msgid="1890207353314751437" name="dropdown_menu">"Menu"</string>
+    <string name="dynamic_color">Kolory dynamiczne</string>
+    <string name="error_generic">Nie udało się odczytać informacji o urządzeniu.</string>
+    <string name="export_done">Zapisano raport</string>
+    <string name="export_failed">Nie udało się zapisać raportu</string>
+    <string name="export_file">Eksportuj do pliku tekstowego</string>
+    <string name="gauge_battery">Bateria</string>
+    <string name="gauge_ram">RAM</string>
+    <string name="gauge_storage">Pamięć</string>
+    <string name="gles_system">OpenGL ES (system)</string>
+    <string name="gpu_renderer">GPU</string>
+    <string name="gpu_vendor">Producent</string>
+    <string name="gpu_version">OpenGL ES (sterownik)</string>
+    <string name="health_cold">Zbyt zimna</string>
+    <string name="health_dead">Zużyta</string>
+    <string name="health_failure">Awaria</string>
+    <string name="health_good">Dobra</string>
+    <string name="health_over_voltage">Zbyt wysokie napięcie</string>
+    <string name="health_overheat">Przegrzana</string>
+    <string name="health_unknown">Nieznana</string>
+    <string msgid="6827826412747255547" name="in_progress">"W toku"</string>
+    <string msgid="7933458017204019916" name="indeterminate">"Częściowo zaznaczone"</string>
+    <string name="lang_english">English</string>
+    <string name="lang_polish">Polski</string>
+    <string name="lang_system">Domyślny systemowy</string>
+    <string name="language">Język</string>
+    <string name="loading">Wczytywanie informacji o urządzeniu…</string>
+    <string name="low_memory">Stan niskiej pamięci</string>
+    <string name="low_memory_threshold">Próg niskiej pamięci</string>
+    <string msgid="2988463736136100848" name="m3c_bottom_sheet_collapse_description">"Zwiń planszę dolną"</string>
+    <string msgid="1555567894577437024" name="m3c_bottom_sheet_dismiss_description">"Zamknij planszę dolną"</string>
+    <string msgid="8403354765404029791" name="m3c_bottom_sheet_drag_handle_description">"Uchwyt do przeciągania"</string>
+    <string msgid="6670819569745899763" name="m3c_bottom_sheet_expand_description">"Rozwiń planszę dolną"</string>
+    <string msgid="3010635850035863127" name="m3c_bottom_sheet_pane_title">"Plansza dolna"</string>
+    <string msgid="8166741421776570875" name="m3c_date_input_headline">"Wprowadzono datę"</string>
+    <string msgid="229313757840775812" name="m3c_date_input_headline_description">"Wprowadzono datę: %1$s"</string>
+    <string msgid="6116910750161463197" name="m3c_date_input_invalid_for_pattern">"Data nie pasuje do oczekiwanego wzorca: %1$s"</string>
+    <string msgid="2521768508935305279" name="m3c_date_input_invalid_not_allowed">"Data jest niedozwolona: %1$s"</string>
+    <string msgid="7052898923934555305" name="m3c_date_input_invalid_year_range">"Data jest poza oczekiwanym zakresem lat %1$s–%2$s"</string>
+    <string msgid="2895559812010326913" name="m3c_date_input_label">"Data"</string>
+    <string msgid="1237013946323089826" name="m3c_date_input_no_input_description">"Brak"</string>
+    <string msgid="7306227249789210568" name="m3c_date_input_title">"Wybierz datę"</string>
+    <string msgid="7605002211875882969" name="m3c_date_picker_headline">"Wybrana data"</string>
+    <string msgid="3664277305226978227" name="m3c_date_picker_headline_description">"Obecnie wybrane: %1$s"</string>
+    <string msgid="8436650776581492840" name="m3c_date_picker_navigate_to_year_description">"Przejdź do roku %1$s"</string>
+    <string msgid="5811000998184572395" name="m3c_date_picker_no_selection_description">"Brak"</string>
+    <string msgid="7813882352367152251" name="m3c_date_picker_scroll_to_earlier_years">"Przewiń, aby wyświetlić wcześniejsze lata"</string>
+    <string msgid="5727367015496556177" name="m3c_date_picker_scroll_to_later_years">"Przewiń, aby wyświetlić późniejsze lata"</string>
+    <string msgid="1804346892470238807" name="m3c_date_picker_switch_to_calendar_mode">"Włącz tryb wprowadzania danych kalendarzowych"</string>
+    <string msgid="395627960681594326" name="m3c_date_picker_switch_to_day_selection">"Przesuń, aby wybrać rok, lub kliknij, aby wrócić do wyboru dnia"</string>
+    <string msgid="2219746470065162704" name="m3c_date_picker_switch_to_input_mode">"Przełącz na tryb wprowadzania tekstu"</string>
+    <string msgid="7142101321095356500" name="m3c_date_picker_switch_to_next_month">"Zmień na następny miesiąc"</string>
+    <string msgid="228438865139394590" name="m3c_date_picker_switch_to_previous_month">"Zmień na poprzedni miesiąc"</string>
+    <string msgid="791651718641787594" name="m3c_date_picker_switch_to_year_selection">"Przełącz na wybór roku"</string>
+    <string msgid="7430790972741451689" name="m3c_date_picker_title">"Wybierz datę"</string>
+    <string msgid="3199387177749801575" name="m3c_date_picker_today_description">"Dzisiaj"</string>
+    <string msgid="2068382232816991922" name="m3c_date_picker_year_picker_pane_title">"Widoczny selektor roku"</string>
+    <string msgid="3190049423327661366" name="m3c_date_range_input_invalid_range_input">"Nieprawidłowy zakres dat"</string>
+    <string msgid="3148384720560189467" name="m3c_date_range_input_title">"Wprowadź daty"</string>
+    <string msgid="2138321128465719402" name="m3c_date_range_picker_day_in_range">"W zakresie"</string>
+    <string msgid="4947636797751277713" name="m3c_date_range_picker_end_headline">"Data końcowa"</string>
+    <string msgid="602077859540990149" name="m3c_date_range_picker_scroll_to_next_month">"Przewiń, aby wyświetlić następny miesiąc"</string>
+    <string msgid="4592174524846109496" name="m3c_date_range_picker_scroll_to_previous_month">"Przewiń, aby wyświetlić poprzedni miesiąc"</string>
+    <string msgid="4665981448952749820" name="m3c_date_range_picker_start_headline">"Data początkowa"</string>
+    <string msgid="3134165431120340385" name="m3c_date_range_picker_title">"Wybierz daty"</string>
+    <string msgid="7617233117134790350" name="m3c_dialog">"Okno"</string>
+    <string msgid="3177828188723359358" name="m3c_dropdown_menu_collapsed">"Zwinięte"</string>
+    <string msgid="2360841780724299882" name="m3c_dropdown_menu_expanded">"Rozwinięte"</string>
+    <string msgid="8687821690726149911" name="m3c_dropdown_menu_toggle">"Pokaż lub ukryj menu"</string>
+    <string msgid="6152806324422087846" name="m3c_search_bar_search">"Szukaj"</string>
+    <string msgid="6152755701819882931" name="m3c_snackbar_dismiss">"Zamknij"</string>
+    <string msgid="7655536806087401899" name="m3c_suggestions_available">"Sugestie znajdziesz poniżej"</string>
+    <string msgid="2786685010796619560" name="m3c_time_picker_am">"AM"</string>
+    <string msgid="2349193472625211372" name="m3c_time_picker_hour">"Godzina"</string>
+    <string msgid="9179527532316922345" name="m3c_time_picker_hour_24h_suffix">"%1$d"</string>
+    <string msgid="8876759303332837035" name="m3c_time_picker_hour_selection">"Wybierz godzinę"</string>
+    <string msgid="3458167507790628988" name="m3c_time_picker_hour_suffix">"%1$d"</string>
+    <string msgid="6973808109666874069" name="m3c_time_picker_hour_text_field">"aby wpisać godzinę"</string>
+    <string msgid="4313071914266462005" name="m3c_time_picker_minute">"Minuta"</string>
+    <string msgid="4699133535056739733" name="m3c_time_picker_minute_selection">"Wybierz minuty"</string>
+    <string msgid="5064177921781937179" name="m3c_time_picker_minute_suffix">"Minuty: %1$d"</string>
+    <string msgid="7661234488295443182" name="m3c_time_picker_minute_text_field">"aby wpisać minuty"</string>
+    <string msgid="5865171949528594571" name="m3c_time_picker_period_toggle_description">"Wybierz AM lub PM"</string>
+    <string msgid="6616362054113087709" name="m3c_time_picker_pm">"PM"</string>
+    <string msgid="1805687647081129904" name="m3c_tooltip_long_press_label">"Pokaż etykietkę"</string>
+    <string msgid="5460405025248574620" name="m3c_tooltip_pane_description">"Etykietka"</string>
+    <string name="manufacturer">Producent</string>
+    <string name="mobile_network_country">Kraj sieci</string>
+    <string name="mobile_operator">Operator</string>
+    <string name="mobile_radio">Typ radia</string>
+    <string name="mobile_roaming">Roaming</string>
+    <string name="mobile_sim_country">Kraj karty SIM</string>
+    <string name="mobile_sim_state">Stan karty SIM</string>
+    <string name="model">Model</string>
+    <string name="more_options">Więcej opcji</string>
+    <string name="nav_apps">Aplikacje</string>
+    <string name="nav_battery">Bateria</string>
+    <string name="nav_dashboard">Pulpit</string>
+    <string name="nav_display">Ekran</string>
+    <string name="nav_hardware">Sprzęt</string>
+    <string name="nav_network">Sieć</string>
+    <string name="nav_search">Szukaj</string>
+    <string name="nav_sensors">Czujniki</string>
+    <string name="nav_system">System</string>
+    <string msgid="542007171693138492" name="navigation_menu">"Menu nawigacyjne"</string>
+    <string name="net_connected">Połączono</string>
+    <string name="net_disconnected">Brak połączenia</string>
+    <string name="net_dns">Serwery DNS</string>
+    <string name="net_downlink">Szacowana prędkość pobierania</string>
+    <string name="net_interface">Interfejs</string>
+    <string name="net_ipv4">Adres IPv4</string>
+    <string name="net_ipv6">Adres IPv6</string>
+    <string name="net_metered">Połączenie z limitem danych</string>
+    <string name="net_status">Stan</string>
+    <string name="net_type">Typ połączenia</string>
+    <string name="net_uplink">Szacowana prędkość wysyłania</string>
+    <string name="net_validated">Dostęp do internetu potwierdzony</string>
+    <string name="no">Nie</string>
+    <string name="no_results">Brak wyników</string>
+    <string msgid="6610465462668679431" name="not_selected">"Nie wybrano"</string>
+    <string name="open_menu">Otwórz menu</string>
+    <string name="plug_ac">Ładowarka sieciowa</string>
+    <string name="plug_dock">Stacja dokująca</string>
+    <string name="plug_none">Zasilanie z baterii</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_wireless">Bezprzewodowe</string>
+    <string name="proximity_far">Daleko</string>
+    <string name="proximity_near">Blisko</string>
+    <string name="radio_none">Brak</string>
+    <string name="ram_available">Dostępna pamięć RAM</string>
+    <string name="ram_label">RAM</string>
+    <string name="ram_total">Całkowita pamięć RAM</string>
+    <string name="ram_used">Używana pamięć RAM</string>
+    <string msgid="5941395253238309765" name="range_end">"Koniec zakresu"</string>
+    <string msgid="7097486360902471446" name="range_start">"Początek zakresu"</string>
+    <string name="refresh">Odśwież</string>
+    <string name="report_not_ready">Informacje o urządzeniu są nadal wczytywane</string>
+    <string name="retry">Spróbuj ponownie</string>
+    <string name="sdk_version">Wersja SDK</string>
+    <string name="search_all_hint">Przeszukaj wszystkie informacje o urządzeniu</string>
+    <string name="search_hint">Szukaj…</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"Szukaj"</string>
+    <string name="section_battery_electrical">Parametry elektryczne</string>
+    <string name="section_battery_status">Stan</string>
+    <string name="section_brightness">Jasność i tekst</string>
+    <string name="section_build">Informacje o kompilacji</string>
+    <string name="section_connection">Połączenie</string>
+    <string name="section_cpu">Procesor</string>
+    <string name="section_device">Urządzenie</string>
+    <string name="section_display">Ekran</string>
+    <string name="section_gpu">Grafika</string>
+    <string name="section_hardware">Podstawowy sprzęt</string>
+    <string name="section_ip">Konfiguracja IP</string>
+    <string name="section_memory">Pamięć operacyjna</string>
+    <string name="section_mobile">Sieć komórkowa</string>
+    <string name="section_os">System operacyjny</string>
+    <string name="section_software">Oprogramowanie</string>
+    <string name="section_storage">Pamięć wewnętrzna</string>
+    <string name="section_usage">Wykorzystanie</string>
+    <string name="section_wifi">Wi-Fi</string>
+    <string msgid="6043586758067023" name="selected">"Wybrano"</string>
+    <string name="sensor_accelerometer">Akcelerometr</string>
+    <string name="sensor_gyroscope">Żyroskop</string>
+    <string name="sensor_light">Czujnik światła</string>
+    <string name="sensor_magnetometer">Magnetometr</string>
+    <string name="sensor_min_delay">Min. opóźnienie</string>
+    <string name="sensor_not_available">Ten czujnik nie jest dostępny na tym urządzeniu</string>
+    <string name="sensor_power">Pobór mocy</string>
+    <string name="sensor_proximity">Czujnik zbliżeniowy</string>
+    <string name="sensor_range">Maks. zakres</string>
+    <string name="sensor_resolution">Rozdzielczość</string>
+    <string name="sensor_type">Typ</string>
+    <string name="sensor_vendor">Producent</string>
+    <string name="sensor_version">Wersja</string>
+    <string name="sensor_waiting">Oczekiwanie na dane…</string>
+    <string formatted="true" name="sensors_all">Wszystkie czujniki (%1$d)</string>
+    <string name="sensors_key">Główne czujniki</string>
+    <string name="sensors_live_test">Test czujników na żywo</string>
+    <string name="sensors_none">Nie znaleziono czujników</string>
+    <string name="settings">Ustawienia</string>
+    <string name="sim_absent">Brak karty SIM</string>
+    <string name="sim_locked">Zablokowana</string>
+    <string name="sim_ready">Gotowa</string>
+    <string name="sim_unknown">Nieznany</string>
+    <string name="soc">SoC</string>
+    <string msgid="4139871816613051306" name="state_empty">"Puste"</string>
+    <string msgid="5834637030682409883" name="state_off">"Wyłączono"</string>
+    <string msgid="1490883874751719580" name="state_on">"Włączono"</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="status_charging">Ładowanie</string>
+    <string name="status_discharging">Rozładowywanie</string>
+    <string name="status_full">Naładowana</string>
+    <string name="status_not_charging">Nie ładuje się</string>
+    <string name="status_unknown">Nieznany</string>
+    <string name="storage_free">Wolne</string>
+    <string name="storage_total">Całkowita pojemność</string>
+    <string name="storage_used">Użyte</string>
+    <string formatted="true" name="storage_used_of">Użyto %1$s z %2$s</string>
+    <string msgid="2561197295334830845" name="switch_role">"Przełącznik"</string>
+    <string name="sys_api_level">Poziom API</string>
+    <string name="sys_codename">Nazwa kodowa wydania</string>
+    <string name="sys_incremental">Wersja przyrostowa</string>
+    <string name="sys_java_vm">Maszyna wirtualna Java</string>
+    <string name="sys_kernel">Wersja jądra</string>
+    <string name="sys_security_patch">Poziom poprawek zabezpieczeń</string>
+    <string name="sys_uptime">Czas działania</string>
+    <string msgid="1672349317127674378" name="tab">"Karta"</string>
+    <string msgid="5946805113151406391" name="template_percent">"<ns1:g id="PERCENTAGE">%1$d</ns1:g> procent."</string>
+    <string name="theme">Motyw</string>
+    <string name="theme_dark">Ciemny</string>
+    <string name="theme_light">Jasny</string>
+    <string name="theme_system">Systemowy</string>
+    <string msgid="3765533235322692011" name="tooltip_description">"etykietka"</string>
+    <string msgid="3124740595719787496" name="tooltip_label">"pokaż etykietkę"</string>
+    <string name="type_bluetooth">Bluetooth</string>
+    <string name="type_ethernet">Ethernet</string>
+    <string name="type_mobile">Dane komórkowe</string>
+    <string name="type_none">Brak</string>
+    <string name="type_vpn">VPN</string>
+    <string name="type_wifi">Wi-Fi</string>
+    <string name="unavailable">Niedostępne</string>
+    <string name="wifi_band">Pasmo</string>
+    <string name="wifi_enabled">Wi-Fi włączone</string>
+    <string name="wifi_frequency">Częstotliwość</string>
+    <string name="wifi_link_speed">Prędkość łącza</string>
+    <string name="wifi_signal">Siła sygnału</string>
+    <string name="wifi_ssid">Nazwa sieci (SSID)</string>
+    <string name="wifi_ssid_restricted">Ukryta (wymaga uprawnienia lokalizacji)</string>
+    <string name="wifi_standard">Standard</string>
+    <string name="yes">Tak</string>
+</resources>
